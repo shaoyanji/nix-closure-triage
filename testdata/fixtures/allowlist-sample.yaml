@@ -1,0 +1,11 @@
+entries:
+  - id: CVE-2024-99991
+    package: curl
+    state: not_affected
+    justification: "vulnerable_code_not_in_execute_path: SOCKS5 proxy support disabled in build"
+    expires: "2027-06-01"
+  - id: CVE-2024-99993
+    package: openssl
+    version: "3.3.2"
+    state: fixed
+    justification: "Patched via nixpkgs backport"

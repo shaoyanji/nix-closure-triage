@@ -16,7 +16,7 @@
           pname = "nix-closure-triage";
           version = "0.1.0";
           src = self;
-          vendorHash = "sha256-m6PKoFFoilIb5HZzwZI1iIOh+0sSCMFVJy9YdRoupNs=";
+          vendorHash = "sha256-FXdtblH5LK1x+C/y67HJh1233hZLDgef2NQaoJ3hQwU=";
           subPackages = [ "cmd/nix-closure-triage" ];
           env.CGO_ENABLED = 0;
           ldflags = [ "-s" "-w" ];
