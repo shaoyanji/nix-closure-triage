@@ -1,0 +1,5 @@
+/nix-closure-triage
+/result
+/result-*
+*.test
+.cache/

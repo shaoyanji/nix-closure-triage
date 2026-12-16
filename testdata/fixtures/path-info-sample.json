@@ -1,0 +1,39 @@
+{
+  "/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-curl-8.11.0": {
+    "deriver": "/nix/store/11111111111111111111111111111111-curl-8.11.0.drv",
+    "narHash": "sha256-HEdg4JYbWLzWjm0iqv7POq5b89YTSitc2ANZVpyaOS4=",
+    "narSize": 512000,
+    "references": [
+      "/nix/store/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-curl-8.11.0",
+      "/nix/store/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb-openssl-3.3.2-lib",
+      "/nix/store/cccccccccccccccccccccccccccccccc-python3.12-requests-2.32.3",
+      "/nix/store/dddddddddddddddddddddddddddddddd-source-stdenv.sh"
+    ]
+  },
+  "/nix/store/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb-openssl-3.3.2-lib": {
+    "deriver": "/nix/store/22222222222222222222222222222222-openssl-3.3.2.drv",
+    "narHash": "sha256-CRZ2hLf42xJqrVlGMwPSque0dN1l5rAWs+oEOa02qZ8=",
+    "narSize": 2048000,
+    "references": [
+      "/nix/store/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb-openssl-3.3.2-lib"
+    ]
+  },
+  "/nix/store/cccccccccccccccccccccccccccccccc-python3.12-requests-2.32.3": {
+    "deriver": null,
+    "narHash": "sha256-HEdg4JYbWLzWjm0iqv7POq5b89YTSitc2ANZVpyaOS4=",
+    "narSize": 128000,
+    "references": []
+  },
+  "/nix/store/dddddddddddddddddddddddddddddddd-source-stdenv.sh": {
+    "deriver": null,
+    "narHash": "sha256-HEdg4JYbWLzWjm0iqv7POq5b89YTSitc2ANZVpyaOS4=",
+    "narSize": 4096,
+    "references": []
+  },
+  "/nix/store/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee-mirrors-list": {
+    "deriver": null,
+    "narHash": "sha256-HEdg4JYbWLzWjm0iqv7POq5b89YTSitc2ANZVpyaOS4=",
+    "narSize": 2048,
+    "references": []
+  }
+}
