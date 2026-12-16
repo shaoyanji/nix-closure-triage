@@ -1,0 +1,10 @@
+# Example operator-asserted VEX allowlist for nix-closure-triage.
+# Supported states: affected | not_affected | fixed | under_investigation
+
+[[entries]]
+id = "CVE-2016-9841"
+package = "zlib"
+version = "1.4"
+state = "not_affected"
+justification = "Cross-ecosystem false positive: Debian epoch range (1:1.2.8.dfsg-4) miscompares against upstream zlib 1.4."
+expires = "2027-06-01"

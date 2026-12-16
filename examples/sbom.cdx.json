@@ -1,0 +1,946 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:707ee593-a6c9-53f3-b5d8-fd66ba88dd5f",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T14:58:17Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "nix-closure-triage",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "root:github:NixOS/nixpkgs/0e38b80e89954d74990f056730ca713b6d95cdd6#curl",
+      "type": "application",
+      "name": "github:NixOS/nixpkgs/0e38b80e89954d74990f056730ca713b6d95cdd6#curl"
+    },
+    "properties": [
+      {
+        "name": "nix-closure-triage:target",
+        "value": "github:NixOS/nixpkgs/0e38b80e89954d74990f056730ca713b6d95cdd6#curl"
+      },
+      {
+        "name": "nix-closure-triage:totalPackages",
+        "value": "22"
+      },
+      {
+        "name": "nix-closure-triage:unidentifiedPackages",
+        "value": "0"
+      }
+    ]
+  },
+  "components": [
+    {
+      "bom-ref": "/nix/store/0pyz2yqh3dicxn8sgiqgbvp052rxm42h-bash-5.3p20",
+      "type": "library",
+      "name": "bash",
+      "version": "5.3p20",
+      "purl": "pkg:nix/bash@5.3p20",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8f5717860c9a17cddda93d19135d0f95263dbf0f0e7ff5075aa300de3687d5db"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://ftpmirror.gnu.org/bash/bash-5.3.tar.gz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/0pyz2yqh3dicxn8sgiqgbvp052rxm42h-bash-5.3p20"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "derivation"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-j1cXhgyaF83dqT0ZE10PlSY9vw8Of/UHWqMA3jaH1ds="
+        },
+        {
+          "name": "nix:deriver",
+          "value": "/nix/store/jhrzjjj77iys0dk34qds20w8zqp02vnv-bash-5.3p20.drv"
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/1cnbn7c4rykqfvzncczlkqxbm1pb37d0-curl-8.23.0-man",
+      "type": "library",
+      "name": "curl",
+      "version": "8.23.0",
+      "purl": "pkg:nix/curl@8.23.0",
+      "cpe": "cpe:2.3:a:haxx:curl:8.23.0:*:*:*:*:*:*:*",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "42429536b3defaadfb4195e5194ecb36793df152cca278ec0f90133b15c3080b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "curl"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://curl.haxx.se/download/curl-8.23.0.tar.xz"
+        },
+        {
+          "type": "website",
+          "url": "https://curl.se/"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/1cnbn7c4rykqfvzncczlkqxbm1pb37d0-curl-8.23.0-man"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "derivation"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-QkKVNrPe+q37QZXlGU7LNnk98VLMonjsD5ATOxXDCAs="
+        },
+        {
+          "name": "nix:deriver",
+          "value": "/nix/store/anwdy0nrc87basglwkgwp8265pq4lwsn-curl-8.23.0.drv"
+        },
+        {
+          "name": "nix:output",
+          "value": "man"
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib",
+      "type": "library",
+      "name": "gcc",
+      "version": "16.2.0",
+      "purl": "pkg:nix/gcc@16.2.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a18a0bf14fb13612d4d2e85becfc2f67bf03f45073efe6dc0db5bdd1e916cc31"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-oYoL8U+xNhLU0uhb7PwvZ78D9FBz7+bcDbW90ekWzDE="
+        },
+        {
+          "name": "nix:output",
+          "value": "lib"
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/5yk9i4x442q0gi3xhjwlkmzq30m8dxmr-xgcc-16.2.0-libgcc",
+      "type": "library",
+      "name": "xgcc",
+      "version": "16.2.0-libgcc",
+      "purl": "pkg:nix/xgcc@16.2.0-libgcc",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f9b292e61f1a38cf0581f0b43964c809ab37e78e9b7f183559d279e86d59909"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/5yk9i4x442q0gi3xhjwlkmzq30m8dxmr-xgcc-16.2.0-libgcc"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-L5spLmHxo4zwWB8LQ5ZMgJqzfnjpt/GDVZ0nnobVmQk="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/60vg3vxyq5wplp3pk5g57chz8rxibjhc-libssh2-1.11.1",
+      "type": "library",
+      "name": "libssh2",
+      "version": "1.11.1",
+      "purl": "pkg:nix/libssh2@1.11.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e68fc1e755d121fa78f5c4069ac2febe8ea958bfeb9b8d2ba8796684cb3cae8e"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/60vg3vxyq5wplp3pk5g57chz8rxibjhc-libssh2-1.11.1"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-5o/B51XRIfp49cQGmsL+vo6pWL/rm40rqHlmhMs8ro4="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/7ki4l9mgqs1bfr9s33vl6wy1jg6a7sqr-zstd-1.6.0",
+      "type": "library",
+      "name": "zstd",
+      "version": "1.6.0",
+      "purl": "pkg:nix/zstd@1.6.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d7ca428eb5b2bd40691081befad67f1471406aa05bfdf1c518004598d325e489"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/7ki4l9mgqs1bfr9s33vl6wy1jg6a7sqr-zstd-1.6.0"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-18pCjrWyvUBpEIG++tZ/FHFAaqBb/fHFGABFmNMl5Ik="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/8hskir8xdgzlbmw7qmxlrkgsr341lfp3-brotli-1.2.1-lib",
+      "type": "library",
+      "name": "brotli",
+      "version": "1.2.1",
+      "purl": "pkg:nix/brotli@1.2.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "540a8b080fba84f80e3f9624f0568ff25dc81379bbb010c9b33fc0702f10c003"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/8hskir8xdgzlbmw7qmxlrkgsr341lfp3-brotli-1.2.1-lib"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-VAqLCA+6hPgOP5Yk8FaP8l3IE3m7sBDJsz/AcC8QwAM="
+        },
+        {
+          "name": "nix:output",
+          "value": "lib"
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9",
+      "type": "library",
+      "name": "openssl",
+      "version": "3.5.9",
+      "purl": "pkg:nix/openssl@3.5.9",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b3f21077b8254df42bcadcc438381234f311d46ca76050252c23f071b3b68f6a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-s/IQd7glTfQrytzEODgSNPMR1GynYFAlLCPwcbO2j2o="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/a355iqyh4f55dya7p99dvh8bxhp9haph-zlib-1.4",
+      "type": "library",
+      "name": "zlib",
+      "version": "1.4",
+      "purl": "pkg:nix/zlib@1.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "db0d31043f5a64f48c0d21ca63178a03b015f918e5b7306d937bdf07d8b9bc1b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/a355iqyh4f55dya7p99dvh8bxhp9haph-zlib-1.4"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-2w0xBD9aZPSMDSHKYxeKA7AV+RjltzBtk3vfB9i5vBs="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8",
+      "type": "library",
+      "name": "libidn2",
+      "version": "2.3.8",
+      "purl": "pkg:nix/libidn2@2.3.8",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "839a49061b8ccd82f7dd9f4a0632e11289ffd221e6693c47e24beda3ed2eeb8a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-g5pJBhuMzYL33Z9KBjLhEon/0iHmaTxH4kvto+0u64o="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/cppmwpv2wnr3f2f4h0j4xym0iivjcsrp-publicsuffix-list-0-unstable-2026-10-22",
+      "type": "library",
+      "name": "publicsuffix-list",
+      "version": "0-unstable-2026-10-22",
+      "purl": "pkg:nix/publicsuffix-list@0-unstable-2026-10-22",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "148188225a6468b7ca262d062a665f4055878c90af2b8fcfda295bd5da3ec708"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/cppmwpv2wnr3f2f4h0j4xym0iivjcsrp-publicsuffix-list-0-unstable-2026-10-22"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-FIGIIlpkaLfKJi0GKmZfQFWHjJCvK4/P2ilb1do+xwg="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/ddbfflcnpqg2mg6dvw6ffcfijgir29pz-curl-8.23.0-bin",
+      "type": "library",
+      "name": "curl",
+      "version": "8.23.0",
+      "purl": "pkg:nix/curl@8.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5561d7efeaa3d4776e4c9dd126abf52e049aa16bb8b23907a4e129e604e6e7fd"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://curl.haxx.se/download/curl-8.23.0.tar.xz"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/ddbfflcnpqg2mg6dvw6ffcfijgir29pz-curl-8.23.0-bin"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "derivation"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-VWHX7+qj1HduTJ3RJqv1LgSaoWu4sjkHpOEp5gTm5/0="
+        },
+        {
+          "name": "nix:deriver",
+          "value": "/nix/store/anwdy0nrc87basglwkgwp8265pq4lwsn-curl-8.23.0.drv"
+        },
+        {
+          "name": "nix:output",
+          "value": "bin"
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/f2i0dpmh1pbk1mbjn4kbp1ddixm946ma-libunistring-1.4.2",
+      "type": "library",
+      "name": "libunistring",
+      "version": "1.4.2",
+      "purl": "pkg:nix/libunistring@1.4.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8e15bdc61b41945dbfd861ab63ec5dbfa9e6cf0d953aa3f155cd299a0e8cad92"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/f2i0dpmh1pbk1mbjn4kbp1ddixm946ma-libunistring-1.4.2"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-jhW9xhtBlF2/2GGrY+xdv6nmzw2VOqPxVc0pmg6MrZI="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79",
+      "type": "library",
+      "name": "glibc",
+      "version": "2.44-79",
+      "purl": "pkg:nix/glibc@2.44-79",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3471c14e02c929c0e4a20206e0d87b5d8a3a6379b1bb4bdfec618c46663a9e9f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-NHHBTgLJKcDkogIG4Nh7XYo6Y3mxu0vf7GGMRmY6np8="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/g659jiwjh3285h0x8akydk3xacf4v6g5-nghttp3-1.19.0",
+      "type": "library",
+      "name": "nghttp3",
+      "version": "1.19.0",
+      "purl": "pkg:nix/nghttp3@1.19.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5cbfa10964f2ae1d365770641d3535fc2b96e190f76d924651d26be43f5c064a"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/g659jiwjh3285h0x8akydk3xacf4v6g5-nghttp3-1.19.0"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-XL+hCWTyrh02V3BkHTU1/CuW4ZD3bZJGUdJr5D9cBko="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/i2fnvbk2zf0ja5aqqg18gygfkv001y9m-gcc-16.2.0-libgcc",
+      "type": "library",
+      "name": "gcc",
+      "version": "16.2.0-libgcc",
+      "purl": "pkg:nix/gcc@16.2.0-libgcc",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c41d60f947b26a7059dd2d3955e12f1bdd8801d91da37a6a8d363b699b12e6e2"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/i2fnvbk2zf0ja5aqqg18gygfkv001y9m-gcc-16.2.0-libgcc"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-xB1g+UeyanBZ3S05VeEvG92IAdkdo3pqjTY7aZsS5uI="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/jg8m2drxlvwx8wic93rlpkywf82jc96s-nghttp2-1.70.0-lib",
+      "type": "library",
+      "name": "nghttp2",
+      "version": "1.70.0",
+      "purl": "pkg:nix/nghttp2@1.70.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8d30d37c9ae734246b1ddffb35e78cf546f84fcbdab1bcaf1f26e3268943b031"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/jg8m2drxlvwx8wic93rlpkywf82jc96s-nghttp2-1.70.0-lib"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-jTDTfJrnNCRrHd/7NeeM9Ub4T8vasbyvHybjJolDsDE="
+        },
+        {
+          "name": "nix:output",
+          "value": "lib"
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/jh7xf2xd4948ydvp212q6p94903mbaxg-libpsl-0.23.3",
+      "type": "library",
+      "name": "libpsl",
+      "version": "0.23.3",
+      "purl": "pkg:nix/libpsl@0.23.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "17df3db514d7d27ae28b3615b87b8af6330369297b68ec2cde3f3c6fc49bb62b"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/jh7xf2xd4948ydvp212q6p94903mbaxg-libpsl-0.23.3"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-F989tRTX0nriizYVuHuK9jMDaSl7aOws3j88b8Sbtis="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/n1x7cnacjhcccdpy1n6dggk3nria3v27-curl-8.23.0",
+      "type": "library",
+      "name": "curl",
+      "version": "8.23.0",
+      "purl": "pkg:nix/curl@8.23.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b21a7c497e77706488591f4c160f375b0ade1f44e0e155d0d56f62f6206bd76f"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/n1x7cnacjhcccdpy1n6dggk3nria3v27-curl-8.23.0"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-shp8SX53cGSIWR9MFg83WwreH0Tg4VXQ1W9i9iBr128="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/rnp1p8yagvcxs1jnrql18vri3ya50yqy-krb5-1.22.3-lib",
+      "type": "library",
+      "name": "krb5",
+      "version": "1.22.3",
+      "purl": "pkg:nix/krb5@1.22.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5f8c4ef9e9e7af485ed9ffa14cbc113fbf3e6b1722ac8d21c9b527288164ee6d"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/rnp1p8yagvcxs1jnrql18vri3ya50yqy-krb5-1.22.3-lib"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-X4xO+ennr0he2f+hTLwRP78+axcirI0hybUnKIFk7m0="
+        },
+        {
+          "name": "nix:output",
+          "value": "lib"
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/sznagy4fa37az5mqarm1zk74m86xlw2b-ngtcp2-1.26.0",
+      "type": "library",
+      "name": "ngtcp2",
+      "version": "1.26.0",
+      "purl": "pkg:nix/ngtcp2@1.26.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "75cd78a82e59ceb52bb9eb67be6f2bca94751138b34137cd0afe1d157d9522c9"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/sznagy4fa37az5mqarm1zk74m86xlw2b-ngtcp2-1.26.0"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-dc14qC5ZzrUruetnvm8rypR1ETizQTfNCv4dFX2VIsk="
+        }
+      ]
+    },
+    {
+      "bom-ref": "/nix/store/wrf25vavap691lrzjy04xlb696m03drb-keyutils-1.6.3-lib",
+      "type": "library",
+      "name": "keyutils",
+      "version": "1.6.3",
+      "purl": "pkg:nix/keyutils@1.6.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "15fb23451f50a5571e4a5efa6147c1d2a7a88d4145a8725fa8ec4dd7b4d6e0ab"
+        }
+      ],
+      "properties": [
+        {
+          "name": "nix:storePath",
+          "value": "/nix/store/wrf25vavap691lrzjy04xlb696m03drb-keyutils-1.6.3-lib"
+        },
+        {
+          "name": "nix-closure-triage:identified",
+          "value": "true"
+        },
+        {
+          "name": "nix-closure-triage:metadataSource",
+          "value": "store-path"
+        },
+        {
+          "name": "nix:narHash",
+          "value": "sha256-FfsjRR9QpVceSl76YUfB0qeojUFFqHJfqOxN17TW4Ks="
+        },
+        {
+          "name": "nix:output",
+          "value": "lib"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "/nix/store/0pyz2yqh3dicxn8sgiqgbvp052rxm42h-bash-5.3p20",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/1cnbn7c4rykqfvzncczlkqxbm1pb37d0-curl-8.23.0-man"
+    },
+    {
+      "ref": "/nix/store/3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79",
+        "/nix/store/i2fnvbk2zf0ja5aqqg18gygfkv001y9m-gcc-16.2.0-libgcc"
+      ]
+    },
+    {
+      "ref": "/nix/store/5yk9i4x442q0gi3xhjwlkmzq30m8dxmr-xgcc-16.2.0-libgcc"
+    },
+    {
+      "ref": "/nix/store/60vg3vxyq5wplp3pk5g57chz8rxibjhc-libssh2-1.11.1",
+      "dependsOn": [
+        "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9",
+        "/nix/store/a355iqyh4f55dya7p99dvh8bxhp9haph-zlib-1.4",
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/7ki4l9mgqs1bfr9s33vl6wy1jg6a7sqr-zstd-1.6.0",
+      "dependsOn": [
+        "/nix/store/3r57nrabqka34f0rscv7i167sivz3fly-gcc-16.2.0-lib",
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/8hskir8xdgzlbmw7qmxlrkgsr341lfp3-brotli-1.2.1-lib",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/a355iqyh4f55dya7p99dvh8bxhp9haph-zlib-1.4",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8",
+      "dependsOn": [
+        "/nix/store/f2i0dpmh1pbk1mbjn4kbp1ddixm946ma-libunistring-1.4.2"
+      ]
+    },
+    {
+      "ref": "/nix/store/cppmwpv2wnr3f2f4h0j4xym0iivjcsrp-publicsuffix-list-0-unstable-2026-10-22"
+    },
+    {
+      "ref": "/nix/store/ddbfflcnpqg2mg6dvw6ffcfijgir29pz-curl-8.23.0-bin",
+      "dependsOn": [
+        "/nix/store/0pyz2yqh3dicxn8sgiqgbvp052rxm42h-bash-5.3p20",
+        "/nix/store/60vg3vxyq5wplp3pk5g57chz8rxibjhc-libssh2-1.11.1",
+        "/nix/store/7ki4l9mgqs1bfr9s33vl6wy1jg6a7sqr-zstd-1.6.0",
+        "/nix/store/8hskir8xdgzlbmw7qmxlrkgsr341lfp3-brotli-1.2.1-lib",
+        "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9",
+        "/nix/store/a355iqyh4f55dya7p99dvh8bxhp9haph-zlib-1.4",
+        "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8",
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79",
+        "/nix/store/g659jiwjh3285h0x8akydk3xacf4v6g5-nghttp3-1.19.0",
+        "/nix/store/jg8m2drxlvwx8wic93rlpkywf82jc96s-nghttp2-1.70.0-lib",
+        "/nix/store/jh7xf2xd4948ydvp212q6p94903mbaxg-libpsl-0.23.3",
+        "/nix/store/n1x7cnacjhcccdpy1n6dggk3nria3v27-curl-8.23.0",
+        "/nix/store/rnp1p8yagvcxs1jnrql18vri3ya50yqy-krb5-1.22.3-lib",
+        "/nix/store/sznagy4fa37az5mqarm1zk74m86xlw2b-ngtcp2-1.26.0"
+      ]
+    },
+    {
+      "ref": "/nix/store/f2i0dpmh1pbk1mbjn4kbp1ddixm946ma-libunistring-1.4.2"
+    },
+    {
+      "ref": "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79",
+      "dependsOn": [
+        "/nix/store/5yk9i4x442q0gi3xhjwlkmzq30m8dxmr-xgcc-16.2.0-libgcc",
+        "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8"
+      ]
+    },
+    {
+      "ref": "/nix/store/g659jiwjh3285h0x8akydk3xacf4v6g5-nghttp3-1.19.0",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/i2fnvbk2zf0ja5aqqg18gygfkv001y9m-gcc-16.2.0-libgcc"
+    },
+    {
+      "ref": "/nix/store/jg8m2drxlvwx8wic93rlpkywf82jc96s-nghttp2-1.70.0-lib",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/jh7xf2xd4948ydvp212q6p94903mbaxg-libpsl-0.23.3",
+      "dependsOn": [
+        "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8",
+        "/nix/store/cppmwpv2wnr3f2f4h0j4xym0iivjcsrp-publicsuffix-list-0-unstable-2026-10-22",
+        "/nix/store/f2i0dpmh1pbk1mbjn4kbp1ddixm946ma-libunistring-1.4.2",
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/n1x7cnacjhcccdpy1n6dggk3nria3v27-curl-8.23.0",
+      "dependsOn": [
+        "/nix/store/60vg3vxyq5wplp3pk5g57chz8rxibjhc-libssh2-1.11.1",
+        "/nix/store/7ki4l9mgqs1bfr9s33vl6wy1jg6a7sqr-zstd-1.6.0",
+        "/nix/store/8hskir8xdgzlbmw7qmxlrkgsr341lfp3-brotli-1.2.1-lib",
+        "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9",
+        "/nix/store/a355iqyh4f55dya7p99dvh8bxhp9haph-zlib-1.4",
+        "/nix/store/b595iz5p53fs9lgf9204vrcmis10b2pp-libidn2-2.3.8",
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79",
+        "/nix/store/g659jiwjh3285h0x8akydk3xacf4v6g5-nghttp3-1.19.0",
+        "/nix/store/jg8m2drxlvwx8wic93rlpkywf82jc96s-nghttp2-1.70.0-lib",
+        "/nix/store/jh7xf2xd4948ydvp212q6p94903mbaxg-libpsl-0.23.3",
+        "/nix/store/rnp1p8yagvcxs1jnrql18vri3ya50yqy-krb5-1.22.3-lib",
+        "/nix/store/sznagy4fa37az5mqarm1zk74m86xlw2b-ngtcp2-1.26.0"
+      ]
+    },
+    {
+      "ref": "/nix/store/rnp1p8yagvcxs1jnrql18vri3ya50yqy-krb5-1.22.3-lib",
+      "dependsOn": [
+        "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9",
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79",
+        "/nix/store/wrf25vavap691lrzjy04xlb696m03drb-keyutils-1.6.3-lib"
+      ]
+    },
+    {
+      "ref": "/nix/store/sznagy4fa37az5mqarm1zk74m86xlw2b-ngtcp2-1.26.0",
+      "dependsOn": [
+        "/nix/store/8znaafghfjkhixmnbvmc8f1lnziha4i1-openssl-3.5.9",
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    },
+    {
+      "ref": "/nix/store/wrf25vavap691lrzjy04xlb696m03drb-keyutils-1.6.3-lib",
+      "dependsOn": [
+        "/nix/store/fnbham638axrrfpkmkhrmkhs50d76cyh-glibc-2.44-79"
+      ]
+    }
+  ]
+}
