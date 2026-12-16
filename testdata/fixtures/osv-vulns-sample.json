@@ -1,0 +1,80 @@
+{
+  "GHSA-curl-kev1": {
+    "id": "GHSA-curl-kev1",
+    "summary": "Heap buffer overflow in curl SOCKS5 proxy handshake (fixture)",
+    "aliases": ["CVE-2024-99991"],
+    "severity": [
+      {
+        "type": "CVSS_V3",
+        "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+    ],
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "OSS-Fuzz",
+          "name": "curl"
+        },
+        "ranges": [
+          {
+            "type": "SEMVER",
+            "events": [
+              {"introduced": "8.0.0"},
+              {"fixed": "8.11.1"}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "PYSEC-2024-99992": {
+    "id": "PYSEC-2024-99992",
+    "summary": "Credential leak on redirect in requests (fixture)",
+    "aliases": ["CVE-2024-99992"],
+    "database_specific": {
+      "severity": "MEDIUM"
+    },
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "PyPI",
+          "name": "requests"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {"introduced": "2.0.0"},
+              {"fixed": "2.32.4"}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "DEBIAN-CVE-2024-99993": {
+    "id": "DEBIAN-CVE-2024-99993",
+    "summary": "OpenSSL TLS handshake DoS (fixture)",
+    "aliases": ["CVE-2024-99993"],
+    "database_specific": {
+      "severity": "HIGH"
+    },
+    "affected": [
+      {
+        "package": {
+          "ecosystem": "Debian:12",
+          "name": "openssl"
+        },
+        "ranges": [
+          {
+            "type": "ECOSYSTEM",
+            "events": [
+              {"introduced": "3.0.0"},
+              {"fixed": "3.3.3"}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

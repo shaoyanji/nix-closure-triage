@@ -1,0 +1,17 @@
+{
+  "catalogVersion": "2026.12.16-fixture",
+  "dateReleased": "2026-12-16T00:00:00Z",
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2024-99991",
+      "vendorProject": "haxx",
+      "product": "curl",
+      "vulnerabilityName": "Fixture curl KEV Vulnerability",
+      "dateAdded": "2024-11-15",
+      "shortDescription": "Fixture KEV entry for offline unit tests.",
+      "requiredAction": "Upgrade curl.",
+      "dueDate": "2024-12-06",
+      "knownRansomwareCampaignUse": "Unknown"
+    }
+  ]
+}
